@@ -1,18 +1,18 @@
 import streamlit as st
 st.title("Streamlit App")
 home_page= st.Page(
-    page= "storm\home.py",
+    page= "storm/home.py",
     title= "HOME",
     #icon= ":material\user:"
 )
 profile_page= st.Page(
-    page= "storm\profile.py",
+    page= "storm/profile.py",
     title= "PROFILE",
     #icon= ":material\user:",
     default= True
 )
 contact_page= st.Page(
-    page= "storm\contact.py",
+    page= "storm/contact.py",
     title= "CONTACT US",
     #icon= ":material\user:"
 )
